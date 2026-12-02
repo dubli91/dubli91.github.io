@@ -20,9 +20,9 @@
 
     ---
 
-    **1728.54**
+    **1730.46**
 
-    추정 순위 약 6,403위
+    추정 순위 약 6,349위
 
 -   :material-medal:{ .lg .middle } __段位 (단위)__
 
@@ -44,7 +44,7 @@
 
     ---
 
-    **2026.11.20**
+    **2026.12.01**
 
     프로필 개설 2026.04.01
 
@@ -60,9 +60,9 @@
 
 | 난이도 | 클리어 | 비율 | 진행도 |
 | --- | ---: | ---: | --- |
-| **EASY**  | 468 / 620 | 75% | <span class="cpi-bar"><span style="width:75%"></span></span> |
-| **CLEAR** | 466 / 620 | 75% | <span class="cpi-bar"><span style="width:75%"></span></span> |
-| **HARD**  | 466 / 620 | 75% | <span class="cpi-bar"><span style="width:75%"></span></span> |
+| **EASY**  | 471 / 620 | 75% | <span class="cpi-bar"><span style="width:75%"></span></span> |
+| **CLEAR** | 469 / 620 | 75% | <span class="cpi-bar"><span style="width:75%"></span></span> |
+| **HARD**  | 469 / 620 | 75% | <span class="cpi-bar"><span style="width:75%"></span></span> |
 
 <!-- cpi:clears:end -->
 
@@ -76,12 +76,12 @@
 | :---: | --- | ---: |
 | <span class="lamp lamp-fc">FC</span> | Full Combo | 0 |
 | <span class="lamp lamp-ex">EX</span> | EX-HARD Clear | 90 |
-| <span class="lamp lamp-hc">HC</span> | Hard Clear | 376 |
+| <span class="lamp lamp-hc">HC</span> | Hard Clear | 379 |
 | <span class="lamp lamp-cl">CL</span> | Clear | 0 |
 | <span class="lamp lamp-ec">EC</span> | Easy Clear | 2 |
-| <span class="lamp lamp-ac">AC</span> | Assist Clear | 5 |
-| <span class="lamp lamp-fa">FA</span> | Failed | 58 |
-| <span class="lamp lamp-np">NP</span> | Not Played | 89 |
+| <span class="lamp lamp-ac">AC</span> | Assist Clear | 4 |
+| <span class="lamp lamp-fa">FA</span> | Failed | 57 |
+| <span class="lamp lamp-np">NP</span> | Not Played | 88 |
 
 <!-- cpi:lamps:end -->
 
@@ -96,7 +96,7 @@
     | 1350~1500 | 68 | 68 | 100% |
     | 1500~1600 | 233 | 230 | 99% |
     | 1600~1650 | 100 | 98 | 98% |
-    | 1650~1700 | 70 | 46 | 66% |
+    | 1650~1700 | 70 | 49 | 70% |
     | 1700+ | 131 | 11 | 8% |
     | 미집계 | 18 | 13 | 72% |
 
@@ -218,7 +218,7 @@ CPI 원본의 HARD 표(適正CPI · 個人差度) **전체**입니다. 매일 �
     | [SOLAR ECLIPSE](https://cpi.makecir.com/scores/view/502) | 1755.20 | 144.27 | <span class="lamp lamp-fa">FA</span> |
     | [STEEL NEEDLE \[L\]](https://cpi.makecir.com/scores/view/404) | 1756.25 | 130.21 | <span class="lamp lamp-fa">FA</span> |
     | [The Chase](https://cpi.makecir.com/scores/view/79) | 1751.46 | 237.96 | <span class="lamp lamp-ac">AC</span> |
-    | [THE PEERLESS UNDER HEAVEN](https://cpi.makecir.com/scores/view/375) | 1776.01 | 137.35 | <span class="lamp lamp-np">NP</span> |
+    | [THE PEERLESS UNDER HEAVEN](https://cpi.makecir.com/scores/view/375) | 1776.01 | 137.35 | <span class="lamp lamp-fa">FA</span> |
     | [Timepiece phase II (CN Ver.)](https://cpi.makecir.com/scores/view/233) | 1773.25 | 117.05 | <span class="lamp lamp-fa">FA</span> |
     | [TITANS RETURN \[L\]](https://cpi.makecir.com/scores/view/257) | 1777.47 | 153.69 | <span class="lamp lamp-np">NP</span> |
     | [VANESSA \[L\]](https://cpi.makecir.com/scores/view/328) | 1774.51 | 110.89 | <span class="lamp lamp-np">NP</span> |
@@ -325,7 +325,7 @@ CPI 원본의 HARD 표(適正CPI · 個人差度) **전체**입니다. 매일 �
     | [NOIXIA](https://cpi.makecir.com/scores/view/552) | 1656.37 | 74.86 | <span class="lamp lamp-hc">HC</span> |
     | [NZM](https://cpi.makecir.com/scores/view/130) | 1678.47 | 88.31 | <span class="lamp lamp-hc">HC</span> |
     | [PARADISE LOST](https://cpi.makecir.com/scores/view/275) | 1681.42 | 75.28 | <span class="lamp lamp-hc">HC</span> |
-    | [Purple Perplex](https://cpi.makecir.com/scores/view/426) | 1666.26 | 127.79 | <span class="lamp lamp-ac">AC</span> |
+    | [Purple Perplex](https://cpi.makecir.com/scores/view/426) | 1666.26 | 127.79 | <span class="lamp lamp-hc">HC</span> |
     | [rage against usual](https://cpi.makecir.com/scores/view/341) | 1694.04 | 126.14 | <span class="lamp lamp-np">NP</span> |
     | [Rave\*it!! Rave\*it!!](https://cpi.makecir.com/scores/view/161) | 1678.37 | 110.41 | <span class="lamp lamp-hc">HC</span> |
     | [Reflux](https://cpi.makecir.com/scores/view/162) | 1665.85 | 83.68 | <span class="lamp lamp-hc">HC</span> |
@@ -349,13 +349,13 @@ CPI 원본의 HARD 표(適正CPI · 個人差度) **전체**입니다. 매일 �
     | [バッド・スイーツ、バッド・ドリーム](https://cpi.makecir.com/scores/view/394) | 1671.84 | 118.91 | <span class="lamp lamp-hc">HC</span> |
     | [ピアノ協奏曲第1番”蠍火” (BlackY Remix)](https://cpi.makecir.com/scores/view/23) | 1659.84 | 85.10 | <span class="lamp lamp-hc">HC</span> |
     | [ピアノ協奏曲第１番”蠍火”](https://cpi.makecir.com/scores/view/349) | 1660.44 | 78.33 | <span class="lamp lamp-hc">HC</span> |
-    | [二人ノ廃城幽踊宴](https://cpi.makecir.com/scores/view/401) | 1693.79 | 99.61 | <span class="lamp lamp-fa">FA</span> |
+    | [二人ノ廃城幽踊宴](https://cpi.makecir.com/scores/view/401) | 1693.79 | 99.61 | <span class="lamp lamp-hc">HC</span> |
     | [君のハートにロックオン \[L\]](https://cpi.makecir.com/scores/view/435) | 1693.64 | 104.83 | <span class="lamp lamp-fa">FA</span> |
     | [東京神話](https://cpi.makecir.com/scores/view/84) | 1663.80 | 72.36 | <span class="lamp lamp-hc">HC</span> |
     | [灼熱Beach Side Bunny (かめりあ&#039;s &quot;Summertime D&#039;n&#039;B&quot; Remix)](https://cpi.makecir.com/scores/view/536) | 1664.40 | 192.67 | <span class="lamp lamp-hc">HC</span> |
     | [真 地獄超特急 -HELL or HELL-](https://cpi.makecir.com/scores/view/142) | 1694.42 | 122.56 | <span class="lamp lamp-fa">FA</span> |
     | [華麗なる大犬円舞曲](https://cpi.makecir.com/scores/view/25) | 1665.67 | 98.06 | <span class="lamp lamp-hc">HC</span> |
-    | [超青少年ノ為ノ超多幸ナ超古典的超舞曲 \[L\]](https://cpi.makecir.com/scores/view/185) | 1692.29 | 87.26 | <span class="lamp lamp-fa">FA</span> |
+    | [超青少年ノ為ノ超多幸ナ超古典的超舞曲 \[L\]](https://cpi.makecir.com/scores/view/185) | 1692.29 | 87.26 | <span class="lamp lamp-hc">HC</span> |
     | [金野火織の金色提言](https://cpi.makecir.com/scores/view/59) | 1676.07 | 89.80 | <span class="lamp lamp-hc">HC</span> |
     | [閠槞彁の願い](https://cpi.makecir.com/scores/view/382) | 1650.58 | 80.20 | <span class="lamp lamp-hc">HC</span> |
 
