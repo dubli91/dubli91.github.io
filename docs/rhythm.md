@@ -20,9 +20,9 @@
 
     ---
 
-    **1730.46**
+    **1730.31**
 
-    추정 순위 약 6,349위
+    추정 순위 약 6,351위
 
 -   :material-medal:{ .lg .middle } __段位 (단위)__
 
@@ -44,7 +44,7 @@
 
     ---
 
-    **2026.12.01**
+    **2026.12.18**
 
     프로필 개설 2026.04.01
 
@@ -60,9 +60,9 @@
 
 | 난이도 | 클리어 | 비율 | 진행도 |
 | --- | ---: | ---: | --- |
-| **EASY**  | 471 / 620 | 75% | <span class="cpi-bar"><span style="width:75%"></span></span> |
-| **CLEAR** | 469 / 620 | 75% | <span class="cpi-bar"><span style="width:75%"></span></span> |
-| **HARD**  | 469 / 620 | 75% | <span class="cpi-bar"><span style="width:75%"></span></span> |
+| **EASY**  | 472 / 620 | 76% | <span class="cpi-bar"><span style="width:76%"></span></span> |
+| **CLEAR** | 470 / 620 | 75% | <span class="cpi-bar"><span style="width:75%"></span></span> |
+| **HARD**  | 470 / 620 | 75% | <span class="cpi-bar"><span style="width:75%"></span></span> |
 
 <!-- cpi:clears:end -->
 
@@ -76,12 +76,12 @@
 | :---: | --- | ---: |
 | <span class="lamp lamp-fc">FC</span> | Full Combo | 0 |
 | <span class="lamp lamp-ex">EX</span> | EX-HARD Clear | 90 |
-| <span class="lamp lamp-hc">HC</span> | Hard Clear | 379 |
+| <span class="lamp lamp-hc">HC</span> | Hard Clear | 380 |
 | <span class="lamp lamp-cl">CL</span> | Clear | 0 |
 | <span class="lamp lamp-ec">EC</span> | Easy Clear | 2 |
 | <span class="lamp lamp-ac">AC</span> | Assist Clear | 4 |
 | <span class="lamp lamp-fa">FA</span> | Failed | 57 |
-| <span class="lamp lamp-np">NP</span> | Not Played | 88 |
+| <span class="lamp lamp-np">NP</span> | Not Played | 87 |
 
 <!-- cpi:lamps:end -->
 
@@ -95,7 +95,7 @@
     | --- | ---: | ---: | ---: |
     | 1350~1500 | 68 | 68 | 100% |
     | 1500~1600 | 233 | 230 | 99% |
-    | 1600~1650 | 100 | 98 | 98% |
+    | 1600~1650 | 100 | 99 | 99% |
     | 1650~1700 | 70 | 49 | 70% |
     | 1700+ | 131 | 11 | 8% |
     | 미집계 | 18 | 13 | 72% |
@@ -291,7 +291,7 @@ CPI 원본의 HARD 표(適正CPI · 個人差度) **전체**입니다. 매일 �
     | [-65℃](https://cpi.makecir.com/scores/view/386) | 1697.47 | 99.16 | <span class="lamp lamp-fa">FA</span> |
     | [2 Beasts Unchained](https://cpi.makecir.com/scores/view/415) | 1650.36 | 105.38 | <span class="lamp lamp-hc">HC</span> |
     | [255](https://cpi.makecir.com/scores/view/60) | 1678.97 | 86.48 | <span class="lamp lamp-ec">EC</span> |
-    | [AIR RAID FROM THA UNDAGROUND \[L\]](https://cpi.makecir.com/scores/view/284) | 1663.37 | 89.74 | <span class="lamp lamp-np">NP</span> |
+    | [AIR RAID FROM THA UNDAGROUND \[L\]](https://cpi.makecir.com/scores/view/284) | 1663.37 | 89.74 | <span class="lamp lamp-fa">FA</span> |
     | [ALBA -黎明- \[L\]](https://cpi.makecir.com/scores/view/575) | 1671.74 | 92.72 | <span class="lamp lamp-hc">HC</span> |
     | [Ancient Scapes \[L\]](https://cpi.makecir.com/scores/view/188) | 1687.14 | 69.27 | <span class="lamp lamp-fa">FA</span> |
     | [Antigravity](https://cpi.makecir.com/scores/view/63) | 1673.43 | 93.13 | <span class="lamp lamp-fa">FA</span> |
@@ -363,7 +363,7 @@ CPI 원본의 HARD 표(適正CPI · 個人差度) **전체**입니다. 매일 �
 
     | 곡명 | 適正CPI | 個人差度 | 램프 |
     | --- | ---: | ---: | :---: |
-    | [1116](https://cpi.makecir.com/scores/view/591) | 1625.56 | 97.75 | <span class="lamp lamp-fa">FA</span> |
+    | [1116](https://cpi.makecir.com/scores/view/591) | 1625.56 | 97.75 | <span class="lamp lamp-hc">HC</span> |
     | [199024club -Re:BounceKiller-](https://cpi.makecir.com/scores/view/117) | 1621.46 | 205.27 | <span class="lamp lamp-hc">HC</span> |
     | [24h Endurance Race](https://cpi.makecir.com/scores/view/506) | 1603.31 | 116.24 | <span class="lamp lamp-hc">HC</span> |
     | [ABSOLUTE EVIL](https://cpi.makecir.com/scores/view/416) | 1603.93 | 98.17 | <span class="lamp lamp-hc">HC</span> |
